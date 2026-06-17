@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: athens_description
+    relative_path: urdf/athens.urdf
+  srdf:
+    relative_path: config/athens.srdf
+  package_settings:
+    author_name: reece
+    author_email: reece.liu15@gmail.com
+    generated_timestamp: 1781684503
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
